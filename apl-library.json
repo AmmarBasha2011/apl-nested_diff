@@ -1,0 +1,20 @@
+{
+  "name": "nested_diff",
+  "package": "nested-diff",
+  "version": "1.0.0",
+  "title": "مكتبة nested_diff للغة APL",
+  "description": "مكتبة nested_diff للغة APL. كلمات عربية للغة APL تلف حزمة nested_diff.",
+  "entry": "nested_diff_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nested-diff"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nested_diff"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nested_diff"
+}
