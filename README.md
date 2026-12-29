@@ -1,3 +1,5 @@
+Last updated: 2026-12-18
+
 # مكتبة nested_diff للغة APL
 
 مكتبة nested_diff للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nested_diff`.
